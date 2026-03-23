@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  servi1:
+    build: .
+    container_name: servi1
+    ports:
+      - "2226:22"   
+      - "8086:80"   
+
+  servi2:
+    build: .
+    container_name: servi2
+    ports:
+      - "2227:22"   
+      - "8087:80"   
